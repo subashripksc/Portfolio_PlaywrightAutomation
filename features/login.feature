@@ -7,4 +7,6 @@ Feature: User Okta authentication for the Admin site login functionality
   @login
   Scenario: Successful login with valid credentials
     When the user enters valid email and password
-    Then the user should be redirected to the Admin site
+    Then the user should be redirected to the Admin site 
+
+    

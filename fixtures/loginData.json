@@ -1,0 +1,11 @@
+{
+  "validCredentials": {
+    "email": "portfolio-test-service-account@intervision.com",
+    "password": "fkroxtxhtktqfvwZj=gk7eqrcrH4hcre"
+  },
+  "invalidCredentials": {
+    "email": "invalid@example.com",
+    "password": "wrongpassword"
+  },
+  "oktaurl": "https://admin.devmgmt.blk/" 
+}

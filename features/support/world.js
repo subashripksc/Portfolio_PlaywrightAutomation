@@ -10,7 +10,7 @@ class CustomWorld {
 
     async launchBrowser() {
         if (!this.browser) {
-            this.browser = await chromium.launch({ headless: true });
+            this.browser = await chromium.launch({ headless: false });
             this.context = await this.browser.newContext({ ignoreHTTPSErrors: true }); // Ignore SSL errors
         }
     }

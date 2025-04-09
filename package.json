@@ -23,5 +23,13 @@
     "directories": {
         "test": "tests"
     },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/SubashriPillai/Portfolio-Playwright-Automation.git"
+    },
+    "bugs": {
+        "url": "https://github.com/SubashriPillai/Portfolio-Playwright-Automation/issues"
+    },
+    "homepage": "https://github.com/SubashriPillai/Portfolio-Playwright-Automation#readme",
     "description": ""
 }

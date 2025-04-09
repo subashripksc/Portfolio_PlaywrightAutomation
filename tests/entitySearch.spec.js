@@ -11,7 +11,8 @@ Before(async function () {
 
 
 Given("the user navigates to the Entity Search module", async function () {
-    await this.entitySearchPage.navigateToEntitySearch();
+    console.log('Navigating to:', loginData.entitySearchurl);
+    
 });
 
 When("they click the plus icon", async function () {

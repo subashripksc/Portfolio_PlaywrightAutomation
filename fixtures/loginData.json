@@ -7,5 +7,6 @@
     "email": "invalid@example.com",
     "password": "wrongpassword"
   },
-  "oktaurl": "https://admin.devmgmt.blk/" 
+  "oktaurl": "https://admin.devmgmt.blk/" ,
+  "entitySearchurl": "https://admin.devmgmt.blk/admin/entity-search"
 }

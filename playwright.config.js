@@ -12,6 +12,6 @@ module.exports = {
     baseURL: 'https://admin.devmgmt.blk/',
   },
   reporter: [['html', { outputFolder: 'playwright-report' }]],
-  globalSetup: './support/globalSetup.js',   // Ensure it's JS, not CJS
-  globalTeardown: './support/globalTeardown.js', // Ensure it's JS, not CJS
+ // globalSetup: 'features/support/setup.js',   // Ensure it's JS, not CJS
+ // globalTeardown: 'features/support/globalTeardown.js', // Ensure it's JS, not CJS
 };

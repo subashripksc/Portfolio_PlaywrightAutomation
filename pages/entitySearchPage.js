@@ -3,7 +3,7 @@ const { expect } = require("@playwright/test");
 class EntitySearchPage {
   constructor(page) {
     this.page = page;
-    this.plusIcon = "//button[@id='add-client']"; // Update with actual locator
+    this.plusIcon = '//*[@id="add-client-button_entity-search"]/span[5]'; 
     this.clientNameField = "#client-name";
     this.clientEmailField = "#client-email";
     this.clientPhoneField = "#client-phone";

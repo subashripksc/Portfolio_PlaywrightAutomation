@@ -1,8 +1,8 @@
 {
-    "entitySearchURL": "https://admin.devmgmt.blk/admin/entity/",
+    "entitySearchURL": "https://admin.devmgmt.blk/admin/entity-search",
     "clientDetails": {
       "name": "John Doe",
-      "email": "johndoe@example.com",
+      "email": "johndoe@bluelock.com",
       "phone": "9876543210",
       "company": "ABC Corp",
       "address": "123 Main St, New York, NY"

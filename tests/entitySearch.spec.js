@@ -1,7 +1,9 @@
-import { Given, When, Then, Before } from "@cucumber/cucumber";
-import { expect } from "@playwright/test";
-import { EntitySearchPage } from "../pages/entitySearchPage";
-import { clientDetails } from "../fixtures/entitySearchData.json";
+const { Given, When, Then, Before } = require('@cucumber/cucumber');
+const { expect } = require('@playwright/test');
+const { EntitySearchPage } = require('../pages/entitySearchPage.js');
+const entitySearchData = require('../fixtures/entitySearchData.json');
+
+
 
 Before(async function () {
     await this.launchBrowser(); // Ensure browser is launched before creating a page
@@ -11,13 +13,14 @@ Before(async function () {
 
 
 Given("the user navigates to the Entity Search module", async function () {
-    console.log('Navigating to:', loginData.entitySearchurl);
-    
+    console.log('Navigating to:', entitySearchData.entitySearchurl);
+    await this.page.goto(entitySearchData.entitySearchurl);
 });
 
+
 When("they click the plus icon", async function () {
-    await this.entitySearchPage.clickPlusIcon();
-});
+    await this.entitySearchPage.addMember();
+  });
 
 Then("they should be navigated to the Add Client page", async function () {
     await expect(this.page).toHaveURL(/.*add-client/);

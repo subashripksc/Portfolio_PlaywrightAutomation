@@ -1,9 +1,7 @@
-const { expect } = require("@playwright/test");
-
 class EntitySearchPage {
   constructor(page) {
     this.page = page;
-    this.plusIcon = '//*[@id="add-client-button_entity-search"]/span[5]'; 
+    this.addMemberBtn = '//*[@id="add-client-button_entity-search"]/span[5]'; 
     this.clientNameField = "#client-name";
     this.clientEmailField = "#client-email";
     this.clientPhoneField = "#client-phone";
@@ -14,11 +12,15 @@ class EntitySearchPage {
   }
 
   async navigateToEntitySearch() {
-    await this.page.goto("https://admin.devmgmt.blk/admin/entity/");
+    await this.page.goto("https://admin.devmgmt.blk/admin/entity-search");
   }
 
-  async clickPlusIcon() {
-    await this.page.click(this.plusIcon);
+  
+  async addMember() {
+    console.log("Waiting for Add Member button...");
+    await this.page.waitForSelector(this.addMemberBtn, { state: 'visible' });
+    console.log("Clicking Add Member...");
+    await this.page.click(this.addMemberBtn);
   }
 
   async addNewClient(clientData) {

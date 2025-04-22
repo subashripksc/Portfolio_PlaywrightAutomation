@@ -2,9 +2,9 @@
 
 module.exports = {
   default: {
-    require: ["tests/vcloudEntitySearch.spec.js", "features/support/world.js", "features/support/setup.js",], 
+    require: ["tests/snapshotReconciliation.spec.js", "features/support/world.js", "features/support/setup.js",], 
     format: ["progress", "html:cucumber-report.html"],
-    paths: ["features/vcloudEntitySearch.feature"]
+    paths: ["features/snapshotReconciliation.feature"]
   }
 };
 

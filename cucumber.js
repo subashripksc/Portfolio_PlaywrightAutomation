@@ -2,9 +2,9 @@
 
 module.exports = {
   default: {
-    require: ["tests/snapshotReconciliation.spec.js", "features/support/world.js", "features/support/setup.js",], 
+    require: ["tests/microsoftHost.spec.js", "features/support/world.js", "features/support/setup.js",], 
     format: ["progress", "html:cucumber-report.html"],
-    paths: ["features/snapshotReconciliation.feature"]
+    paths: ["features/microsoftHost.feature"]
   }
 };
 

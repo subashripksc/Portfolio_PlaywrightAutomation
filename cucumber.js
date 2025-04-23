@@ -2,9 +2,9 @@
 
 module.exports = {
   default: {
-    require: ["tests/microsoftHost.spec.js", "features/support/world.js", "features/support/setup.js",], 
+    require: ["tests/recoveryTest.spec.js", "features/support/world.js", "features/support/setup.js",], 
     format: ["progress", "html:cucumber-report.html"],
-    paths: ["features/microsoftHost.feature"]
+    paths: ["features/recoveryTest.feature"]
   }
 };
 

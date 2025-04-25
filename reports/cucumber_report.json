@@ -1,0 +1,76 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "verify-storage-tier-mapping-page;verify-storage-tier-page-functionality",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Verify Storage Tier page Functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1810671499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I am logged in to the application",
+            "match": {
+              "location": "tests\\storageTiermapping.spec.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29460564299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user navigate to Storage Tier Mapping Page",
+            "match": {
+              "location": "tests\\storageTiermapping.spec.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24020296200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "the user can able to add mapping",
+            "match": {
+              "location": "tests\\storageTiermapping.spec.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30437941200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "verify-storage-tier-mapping-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Verify Storage Tier Mapping Page",
+    "tags": [],
+    "uri": "features\\storageTierMapping.feature"
+  }
+]

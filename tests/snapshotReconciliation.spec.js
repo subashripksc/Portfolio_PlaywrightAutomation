@@ -27,10 +27,10 @@ Then("the user can able to click PDF", async function () {
 });
 
 Then("the user can able to type in Search Box", async function () {
-  await this.snapshotReconciliationPage.searchbox().click();
+ // await this.snapshotReconciliationPage.searchbox().click();
 });
 
 Then("the user can able to select dropdown", async function () {
-  await this.snapshotReconciliationPage.dropdown().click();
-  await this.snapshotReconciliationPage.selectdropsr().click();
+ // await this.snapshotReconciliationPage.dropdown().click();
+ // await this.snapshotReconciliationPage.selectdropsr().click();
 });

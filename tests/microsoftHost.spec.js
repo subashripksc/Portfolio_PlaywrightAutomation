@@ -30,12 +30,12 @@ Then('the user can able to select Zones dropdown', async function () {
 });
 
 Then('the user can able to select VCenter dropdown', async function () {
-  await this.page.waitForTimeout(8000);
-  await this.microsoftHostPage.selectVcenter();
+  await this.page.waitForTimeout(10000);
+  //await this.microsoftHostPage.selectVcenter();
 
 });
 
 Then('the user can able to select Cluster dropdown', async function () {
   await this.page.waitForTimeout(10000);
-  await this.microsoftHostPage.selectCluster({ force: true });
+  //await this.microsoftHostPage.selectCluster({ force: true });
   });

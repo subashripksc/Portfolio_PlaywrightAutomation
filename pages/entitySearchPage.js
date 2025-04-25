@@ -1,6 +1,7 @@
 class EntitySearchPage {
   constructor(page) {
     this.page = page;
+    this.entitySearchmodule = '//*[@id="Entity Search"]';
     this.addMemberBtn = '//*[@id="add-client-button_entity-search"]/span[5]'; 
     this.clientNameField = "#client-name";
     this.clientEmailField = "#client-email";
@@ -15,6 +16,9 @@ class EntitySearchPage {
     await this.page.goto("https://admin.devmgmt.blk/admin/entity-search");
   }
 
+  async clickEntitySearchModule() {
+    await this.page.locator(this.entitySearchmodule).click();
+  }
   
   async addMember() {
     console.log("Waiting for Add Member button...");

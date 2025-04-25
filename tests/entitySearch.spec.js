@@ -2,6 +2,8 @@ const { Given, When, Then, Before } = require('@cucumber/cucumber');
 const { expect } = require('@playwright/test');
 const { EntitySearchPage } = require('../pages/entitySearchPage.js');
 const entitySearchData = require('../fixtures/entitySearchData.json');
+const { LoginPage } = require('../pages/loginPage.js');
+const loginData = require('../fixtures/loginData.json');
 
 
 
@@ -9,12 +11,17 @@ Before(async function () {
     await this.launchBrowser(); // Ensure browser is launched before creating a page
     await this.newPage();
     this.entitySearchPage = new EntitySearchPage(this.page);
+    this.loginPage = new LoginPage(this.page);
 });
 
 
 Given("the user navigates to the Entity Search module", async function () {
-    console.log('Navigating to:', entitySearchData.entitySearchurl);
-    await this.page.goto(entitySearchData.entitySearchurl);
+    await this.page.goto(loginData.oktaurl, { waitUntil: 'load', timeout: 80000 });
+        await this.loginPage.login(loginData.validCredentials.email, loginData.validCredentials.password);
+        await this.page.waitForLoadState('networkidle');
+        await this.entitySearchPage.clickEntitySearchModule();
+    //console.log('Navigating to:', entitySearchData.entitySearchurl);
+    //await this.page.goto(entitySearchData.entitySearchurl);
 });
 
 

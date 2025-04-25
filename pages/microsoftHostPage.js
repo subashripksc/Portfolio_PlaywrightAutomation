@@ -22,7 +22,7 @@ class MicrosoftHostPage {
     }
   
     async selectVcenter() {
-      await this.page.locator(this.vcenterDropdown).dblclick();
+      await this.page.locator(this.vcenterDropdown).click();
       //await this.page.locator(this.selectVcenterOption).click();
     }
   

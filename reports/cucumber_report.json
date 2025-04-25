@@ -4,56 +4,70 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-storage-tier-mapping-page;verify-storage-tier-page-functionality",
+        "id": "verify-snapshot-reconciliation-page;verify-snapshot-reconciliation-page-functionality",
         "keyword": "Scenario",
         "line": 4,
-        "name": "Verify Storage Tier page Functionality",
+        "name": "Verify Snapshot Reconciliation page Functionality",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1810671499
+              "duration": 1771750799
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
             "line": 5,
-            "name": "I am logged in to the application",
+            "name": "the user navigates to Snapshot Reconciliation Page",
             "match": {
-              "location": "tests\\storageTiermapping.spec.js:15"
+              "location": "tests\\snapshotReconciliation.spec.js:15"
             },
             "result": {
               "status": "passed",
-              "duration": 29460564299
+              "duration": 53341684300
             }
           },
           {
             "arguments": [],
-            "keyword": "When ",
+            "keyword": "Then ",
             "line": 6,
-            "name": "the user navigate to Storage Tier Mapping Page",
+            "name": "the user can able to click PDF",
             "match": {
-              "location": "tests\\storageTiermapping.spec.js:21"
+              "location": "tests\\snapshotReconciliation.spec.js:25"
             },
             "result": {
               "status": "passed",
-              "duration": 24020296200
+              "duration": 2043597499
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 7,
-            "name": "the user can able to add mapping",
+            "name": "the user can able to type in Search Box",
             "match": {
-              "location": "tests\\storageTiermapping.spec.js:27"
+              "location": "tests\\snapshotReconciliation.spec.js:29"
             },
             "result": {
-              "status": "passed",
-              "duration": 30437941200
+              "status": "failed",
+              "duration": 642299,
+              "error_message": "TypeError: this.snapshotReconciliationPage.searchbox is not a function\n    at CustomWorld.<anonymous> (C:\\projects\\PlayWrightAutomation\\tests\\snapshotReconciliation.spec.js:30:41)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the user can able to select dropdown",
+            "match": {
+              "location": "tests\\snapshotReconciliation.spec.js:33"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
             }
           }
         ],
@@ -66,11 +80,11 @@
         "type": "scenario"
       }
     ],
-    "id": "verify-storage-tier-mapping-page",
+    "id": "verify-snapshot-reconciliation-page",
     "line": 1,
     "keyword": "Feature",
-    "name": "Verify Storage Tier Mapping Page",
+    "name": "Verify Snapshot Reconciliation Page",
     "tags": [],
-    "uri": "features\\storageTierMapping.feature"
+    "uri": "features\\snapshotReconciliation.feature"
   }
 ]

@@ -1,8 +1,8 @@
 module.exports = {
   default: {
-    require: ["tests/snapshotReconciliation.spec.js", "features/support/world.js", "features/support/setup.js",], 
+    require: ["tests/acfSearch.spec.js", "features/support/world.js", "features/support/setup.js",], 
     format: ["progress", "html:cucumber-report.html"],
-    paths: ["features/snapshotReconciliation.feature"]
+    paths: ["features/acfSearch.feature"]
   }
 };
 

@@ -4,69 +4,43 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-snapshot-reconciliation-page;verify-snapshot-reconciliation-page-functionality",
+        "id": "verify-acf-page;verify-acf-search-page-functionality",
         "keyword": "Scenario",
         "line": 4,
-        "name": "Verify Snapshot Reconciliation page Functionality",
+        "name": "Verify ACF Search page Functionality",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1829314200
+              "duration": 1183146300
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
             "line": 5,
-            "name": "the user navigates to Snapshot Reconciliation Page",
+            "name": "I am logged in to the application",
             "match": {
-              "location": "tests\\snapshotReconciliation.spec.js:15"
+              "location": "tests\\acfSearch.spec.js:16"
             },
             "result": {
               "status": "passed",
-              "duration": 57455339700
+              "duration": 31138523400
             }
           },
           {
             "arguments": [],
-            "keyword": "Then ",
+            "keyword": "When ",
             "line": 6,
-            "name": "the user can able to click PDF",
+            "name": "Navigates to Verify ACF search page",
             "match": {
-              "location": "tests\\snapshotReconciliation.spec.js:25"
+              "location": "tests\\acfSearch.spec.js:22"
             },
             "result": {
               "status": "passed",
-              "duration": 2133067000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 7,
-            "name": "the user can able to type in Search Box",
-            "match": {
-              "location": "tests\\snapshotReconciliation.spec.js:29"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 563799
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "the user can able to select dropdown",
-            "match": {
-              "location": "tests\\snapshotReconciliation.spec.js:33"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 273399
+              "duration": 36503964899
             }
           }
         ],
@@ -79,11 +53,11 @@
         "type": "scenario"
       }
     ],
-    "id": "verify-snapshot-reconciliation-page",
+    "id": "verify-acf-page",
     "line": 1,
     "keyword": "Feature",
-    "name": "Verify Snapshot Reconciliation Page",
+    "name": "Verify ACF Page",
     "tags": [],
-    "uri": "features\\snapshotReconciliation.feature"
+    "uri": "features\\acfSearch.feature"
   }
 ]

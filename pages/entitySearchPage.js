@@ -9,7 +9,7 @@ class EntitySearchPage {
     this.clientCompanyField = "#client-company";
     this.clientAddressField = "#client-address";
     this.submitButton = "#submit-client";
-    this.successMessage = ".success-msg"; // Update with actual selector
+    this.successMessage = ".success-msg"; 
   }
 
   async navigateToEntitySearch() {

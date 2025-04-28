@@ -1,5 +1,3 @@
-
-
 module.exports = {
   default: {
     require: ["tests/snapshotReconciliation.spec.js", "features/support/world.js", "features/support/setup.js",], 

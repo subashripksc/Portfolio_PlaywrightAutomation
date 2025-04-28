@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1771750799
+              "duration": 1829314200
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 53341684300
+              "duration": 57455339700
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2043597499
+              "duration": 2133067000
             }
           },
           {
@@ -52,9 +52,8 @@
               "location": "tests\\snapshotReconciliation.spec.js:29"
             },
             "result": {
-              "status": "failed",
-              "duration": 642299,
-              "error_message": "TypeError: this.snapshotReconciliationPage.searchbox is not a function\n    at CustomWorld.<anonymous> (C:\\projects\\PlayWrightAutomation\\tests\\snapshotReconciliation.spec.js:30:41)"
+              "status": "passed",
+              "duration": 563799
             }
           },
           {
@@ -66,8 +65,8 @@
               "location": "tests\\snapshotReconciliation.spec.js:33"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 273399
             }
           }
         ],

@@ -1,0 +1,12 @@
+{
+    "validCredentials": {
+      "email": "Kamali@intervision.com",
+      "firstName": "Kamali",
+      "lastName": "Pillai"
+    },
+    "invalidCredentials": {
+      "email": "Kamal@intervision.com",
+      "firstName": "",
+      "lastName": ""
+    }
+  }

@@ -4,17 +4,17 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-distribution-list-page;verify-distribution-list-page-functionality",
+        "id": "verify-portfolio-administrator-page;verify-add-new-administrator-and-edit-administrator-page-functionality",
         "keyword": "Scenario",
         "line": 4,
-        "name": "Verify Distribution list page Functionality",
+        "name": "Verify Add new Administrator and Edit Administrator page Functionality",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1871766500
+              "duration": 1018510400
             }
           },
           {
@@ -23,115 +23,50 @@
             "line": 5,
             "name": "I am logged in to the application",
             "match": {
-              "location": "tests\\distributionList.spec.js:16"
+              "location": "tests\\portfolioAdministrators.spec.js:16"
             },
             "result": {
               "status": "passed",
-              "duration": 30916330899
+              "duration": 29339124499
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 6,
-            "name": "Navigate to Distribution List Page",
+            "name": "Navigate to Portfolio Administrator Page",
             "match": {
-              "location": "tests\\distributionList.spec.js:22"
+              "location": "tests\\portfolioAdministrators.spec.js:22"
             },
             "result": {
               "status": "passed",
-              "duration": 24913364300
+              "duration": 25360454399
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 7,
-            "name": "Verify that the user can able to create new Filter",
+            "name": "Verify Add New Administrator page functionality",
             "match": {
-              "location": "tests\\distributionList.spec.js:28"
+              "location": "tests\\portfolioAdministrators.spec.js:28"
             },
             "result": {
               "status": "passed",
-              "duration": 18140923699
+              "duration": 16411577500
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 8,
-            "name": "Verify that the user can able to select ACF Support type",
+            "name": "Verify Edit Administrator page functionality",
             "match": {
-              "location": "tests\\distributionList.spec.js:38"
+              "location": "tests\\portfolioAdministrators.spec.js:44"
             },
             "result": {
               "status": "passed",
-              "duration": 251000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 9,
-            "name": "Verify that the user can able to select Client type",
-            "match": {
-              "location": "tests\\distributionList.spec.js:43"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 190000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 10,
-            "name": "Verify that the user can able to select Zone location",
-            "match": {
-              "location": "tests\\distributionList.spec.js:48"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 164999
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 11,
-            "name": "Verify that the user can able to select Managed Service",
-            "match": {
-              "location": "tests\\distributionList.spec.js:53"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 525399
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 12,
-            "name": "Verify that the user can able to select Support package",
-            "match": {
-              "location": "tests\\distributionList.spec.js:58"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 749700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 13,
-            "name": "Verify that the user can able to select VDC TypeS",
-            "match": {
-              "location": "tests\\distributionList.spec.js:63"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 497799
+              "duration": 191200
             }
           }
         ],
@@ -144,11 +79,11 @@
         "type": "scenario"
       }
     ],
-    "id": "verify-distribution-list-page",
+    "id": "verify-portfolio-administrator-page",
     "line": 1,
     "keyword": "Feature",
-    "name": "Verify Distribution List Page",
+    "name": "Verify Portfolio Administrator Page",
     "tags": [],
-    "uri": "features\\distributionList.feature"
+    "uri": "features\\portfolioAdmin.feature"
   }
 ]

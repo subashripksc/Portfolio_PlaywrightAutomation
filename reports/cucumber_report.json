@@ -4,17 +4,17 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-acf-page;verify-acf-search-page-functionality",
+        "id": "verify-distribution-list-page;verify-distribution-list-page-functionality",
         "keyword": "Scenario",
         "line": 4,
-        "name": "Verify ACF Search page Functionality",
+        "name": "Verify Distribution list page Functionality",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1183146300
+              "duration": 1871766500
             }
           },
           {
@@ -23,24 +23,115 @@
             "line": 5,
             "name": "I am logged in to the application",
             "match": {
-              "location": "tests\\acfSearch.spec.js:16"
+              "location": "tests\\distributionList.spec.js:16"
             },
             "result": {
               "status": "passed",
-              "duration": 31138523400
+              "duration": 30916330899
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 6,
-            "name": "Navigates to Verify ACF search page",
+            "name": "Navigate to Distribution List Page",
             "match": {
-              "location": "tests\\acfSearch.spec.js:22"
+              "location": "tests\\distributionList.spec.js:22"
             },
             "result": {
               "status": "passed",
-              "duration": 36503964899
+              "duration": 24913364300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "Verify that the user can able to create new Filter",
+            "match": {
+              "location": "tests\\distributionList.spec.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18140923699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "Verify that the user can able to select ACF Support type",
+            "match": {
+              "location": "tests\\distributionList.spec.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 251000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "Verify that the user can able to select Client type",
+            "match": {
+              "location": "tests\\distributionList.spec.js:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 190000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "Verify that the user can able to select Zone location",
+            "match": {
+              "location": "tests\\distributionList.spec.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Verify that the user can able to select Managed Service",
+            "match": {
+              "location": "tests\\distributionList.spec.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 525399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "Verify that the user can able to select Support package",
+            "match": {
+              "location": "tests\\distributionList.spec.js:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 749700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "Verify that the user can able to select VDC TypeS",
+            "match": {
+              "location": "tests\\distributionList.spec.js:63"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 497799
             }
           }
         ],
@@ -53,11 +144,11 @@
         "type": "scenario"
       }
     ],
-    "id": "verify-acf-page",
+    "id": "verify-distribution-list-page",
     "line": 1,
     "keyword": "Feature",
-    "name": "Verify ACF Page",
+    "name": "Verify Distribution List Page",
     "tags": [],
-    "uri": "features\\acfSearch.feature"
+    "uri": "features\\distributionList.feature"
   }
 ]

@@ -4,17 +4,17 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-portfolio-administrator-page;verify-add-new-administrator-and-edit-administrator-page-functionality",
+        "id": "verify-licensing-page;verify-licenses-and-vsphere-licensing-page-functionality",
         "keyword": "Scenario",
         "line": 4,
-        "name": "Verify Add new Administrator and Edit Administrator page Functionality",
+        "name": "Verify Licenses and vSphere Licensing page Functionality",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1018510400
+              "duration": 2220260000
             }
           },
           {
@@ -23,50 +23,50 @@
             "line": 5,
             "name": "I am logged in to the application",
             "match": {
-              "location": "tests\\portfolioAdministrators.spec.js:16"
+              "location": "tests\\licensing.spec.js:16"
             },
             "result": {
               "status": "passed",
-              "duration": 29339124499
+              "duration": 28736061499
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 6,
-            "name": "Navigate to Portfolio Administrator Page",
+            "name": "the user navigate to Licensing Page",
             "match": {
-              "location": "tests\\portfolioAdministrators.spec.js:22"
+              "location": "tests\\licensing.spec.js:22"
             },
             "result": {
               "status": "passed",
-              "duration": 25360454399
+              "duration": 26410666499
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 7,
-            "name": "Verify Add New Administrator page functionality",
+            "name": "the user navigate to Licenses Page",
             "match": {
-              "location": "tests\\portfolioAdministrators.spec.js:28"
+              "location": "tests\\licensing.spec.js:28"
             },
             "result": {
               "status": "passed",
-              "duration": 16411577500
+              "duration": 16833087299
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 8,
-            "name": "Verify Edit Administrator page functionality",
+            "name": "the user navigate to vSphere Licensing Page",
             "match": {
-              "location": "tests\\portfolioAdministrators.spec.js:44"
+              "location": "tests\\licensing.spec.js:40"
             },
             "result": {
               "status": "passed",
-              "duration": 191200
+              "duration": 33209585500
             }
           }
         ],
@@ -79,11 +79,11 @@
         "type": "scenario"
       }
     ],
-    "id": "verify-portfolio-administrator-page",
+    "id": "verify-licensing-page",
     "line": 1,
     "keyword": "Feature",
-    "name": "Verify Portfolio Administrator Page",
+    "name": "Verify Licensing Page",
     "tags": [],
-    "uri": "features\\portfolioAdmin.feature"
+    "uri": "features\\licensing.feature"
   }
 ]

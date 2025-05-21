@@ -3,12 +3,15 @@
     "version": "1.0.0",
     "main": "index.js",
     "scripts": {
-        
         "test": "cucumber-js --format json:./reports/cucumber_report.json",
         "report": "node generateReport.js",
         "email": "node sendEmail.js",
         "playwright-test": "playwright test",
-        "ci-test": "set NODE_OPTIONS=--experimental-vm-modules && cucumber-js"
+        "ci-test": "set NODE_OPTIONS=--experimental-vm-modules && cucumber-js",
+        "test:chromium": "cross-env BROWSER=chromium cucumber-js",
+        "test:firefox": "cross-env BROWSER=firefox cucumber-js",
+        "test:webkit": "cross-env BROWSER=webkit cucumber-js",
+        "parallel-test": "concurrently \"npm run test:chromium\" \"npm run test:firefox\" \"npm run test:webkit\""
     },
     "keywords": [],
     "author": "",
@@ -18,12 +21,14 @@
         "@playwright/test": "^1.50.1",
         "@types/node": "^22.13.4",
         "chai": "^5.2.0",
+        "cross-env": "^7.0.3",
         "cucumber-html-reporter": "^7.2.0"
     },
     "dependencies": {
+        "concurrently": "^9.1.2",
         "dotenv": "^16.4.7",
         "nodemailer": "^6.10.1",
-        "playwright": "^1.50.1"
+        "playwright": "^1.52.0"
     },
     "directories": {
         "test": "tests"

@@ -1,0 +1,9 @@
+
+    {
+    "validCredentials": {
+        "licensesPassword": "P@ssW0rd!"
+    },
+    "invalidCredentials": {
+      "licensesPassword": "Farrer"
+    }
+  }

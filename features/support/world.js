@@ -1,6 +1,5 @@
 const { setWorldConstructor } = require('@cucumber/cucumber');
-const { chromium } = require('playwright');
-
+const { chromium, firefox, webkit } = require('playwright');
 class CustomWorld {
     constructor() {
         this.browser = null;
@@ -10,8 +9,10 @@ class CustomWorld {
 
     async launchBrowser() {
         if (!this.browser) {
+            const browserType = process.env.BROWSER || 'chromium';
+            const browser = { chromium, firefox, webkit }[browserType];
             this.browser = await chromium.launch({ headless: false });
-            this.context = await this.browser.newContext({ ignoreHTTPSErrors: true }); // Ignore SSL errors
+            this.context = await this.browser.newContext({ ignoreHTTPSErrors: true }); 
         }
     }
 

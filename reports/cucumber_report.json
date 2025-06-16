@@ -4,86 +4,134 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-licensing-page;verify-licenses-and-vsphere-licensing-page-functionality",
+        "id": "verify-heads-up-module;verify-heads-up-page-functionality",
         "keyword": "Scenario",
-        "line": 4,
-        "name": "Verify Licenses and vSphere Licensing page Functionality",
+        "line": 3,
+        "name": "Verify Heads up page Functionality",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2220260000
+              "duration": 2015779999
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 5,
+            "line": 4,
             "name": "I am logged in to the application",
             "match": {
-              "location": "tests\\licensing.spec.js:16"
+              "location": "tests\\headsup.spec.js:16"
             },
             "result": {
               "status": "passed",
-              "duration": 28736061499
+              "duration": 35649715100
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 6,
-            "name": "the user navigate to Licensing Page",
+            "line": 5,
+            "name": "Navigate to Heads up Page",
             "match": {
-              "location": "tests\\licensing.spec.js:22"
+              "location": "tests\\headsup.spec.js:22"
             },
             "result": {
               "status": "passed",
-              "duration": 26410666499
+              "duration": 30106863399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "Navigate to Alerts Page",
+            "match": {
+              "location": "tests\\headsup.spec.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8076344899
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 7,
-            "name": "the user navigate to Licenses Page",
+            "name": "Verify Alerts Page Functionality",
             "match": {
-              "location": "tests\\licensing.spec.js:28"
+              "location": "tests\\headsup.spec.js:35"
             },
             "result": {
               "status": "passed",
-              "duration": 16833087299
+              "duration": 9328425399
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 8,
-            "name": "the user navigate to vSphere Licensing Page",
+            "name": "Verify Feedback Page Functionality",
             "match": {
-              "location": "tests\\licensing.spec.js:40"
+              "location": "tests\\headsup.spec.js:42"
             },
             "result": {
-              "status": "passed",
-              "duration": 33209585500
+              "status": "failed",
+              "duration": 38025468900,
+              "error_message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//*[@id=\"Heads up_Feedback\"]')\u001b[22m\n\n    at HeadsupPage.clickFeedbackModule (C:\\projects\\PlayWrightAutomation\\pages\\headsupPage.js:62:54)\n    at CustomWorld.<anonymous> (C:\\projects\\PlayWrightAutomation\\tests\\headsup.spec.js:44:26)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "Verify Maintenance Windows Page Functionality",
+            "match": {
+              "location": "tests\\headsup.spec.js:51"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "Verify Rule Category Controls Page Functionality",
+            "match": {
+              "location": "tests\\headsup.spec.js:68"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Verify Rules Page Functionality",
+            "match": {
+              "location": "tests\\headsup.spec.js:74"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
             }
           }
         ],
-        "tags": [
-          {
-            "name": "@smoke",
-            "line": 3
-          }
-        ],
+        "tags": [],
         "type": "scenario"
       }
     ],
-    "id": "verify-licensing-page",
+    "id": "verify-heads-up-module",
     "line": 1,
     "keyword": "Feature",
-    "name": "Verify Licensing Page",
+    "name": "Verify Heads up Module",
     "tags": [],
-    "uri": "features\\licensing.feature"
+    "uri": "features\\headsup.feature"
   }
 ]

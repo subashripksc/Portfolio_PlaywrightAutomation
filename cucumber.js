@@ -1,8 +1,8 @@
 module.exports = {
   default: {
-    require: ["tests/licensing.spec.js", "features/support/world.js", "features/support/setup.js",], 
+    require: ["tests/headsup.spec.js", "features/support/world.js", "features/support/setup.js",], 
     format: ["progress", "html:cucumber-report.html"],
-    paths: ["features/licensing.feature"]
+    paths: ["features/headsup.feature"]
   }
 };
 

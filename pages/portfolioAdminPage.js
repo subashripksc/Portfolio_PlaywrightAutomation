@@ -35,7 +35,7 @@ class PortfolioAdminPage {
   
 
           console.log('Waiting for lastName input field...');
-          await this.page.waitForSelector(this.lastNameInput, { timeout: 60000 }); 
+          await this.page.waitForSelector(this.lastNameInput, { timeout: 60000 });
           console.log('Filling password input field...');
           await this.page.fill(this.lastNameInput, lastName);
 

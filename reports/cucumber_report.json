@@ -4,17 +4,17 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-heads-up-module;verify-heads-up-page-functionality",
+        "id": "verify-invoice-management-module;verify-invoice-management-page-functionality",
         "keyword": "Scenario",
         "line": 3,
-        "name": "Verify Heads up page Functionality",
+        "name": "Verify Invoice Management page Functionality",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2015779999
+              "duration": 2264263199
             }
           },
           {
@@ -23,99 +23,60 @@
             "line": 4,
             "name": "I am logged in to the application",
             "match": {
-              "location": "tests\\headsup.spec.js:16"
+              "location": "tests\\invoice.spec.js:16"
             },
             "result": {
-              "status": "passed",
-              "duration": 35649715100
+              "status": "failed",
+              "duration": 22087152699,
+              "error_message": "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://admin.devmgmt.blk/\nCall log:\n\u001b[2m  - navigating to \"https://admin.devmgmt.blk/\", waiting until \"load\"\u001b[22m\n\n    at CustomWorld.<anonymous> (C:\\projects\\PlayWrightAutomation\\tests\\invoice.spec.js:17:21)"
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 5,
-            "name": "Navigate to Heads up Page",
+            "name": "Navigate to Invoices Page and verify its functionality",
             "match": {
-              "location": "tests\\headsup.spec.js:22"
+              "location": "tests\\invoice.spec.js:22"
             },
             "result": {
-              "status": "passed",
-              "duration": 30106863399
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 6,
-            "name": "Navigate to Alerts Page",
+            "name": "Verify Cost Analysis Page Functionality",
             "match": {
-              "location": "tests\\headsup.spec.js:28"
+              "location": "tests\\invoice.spec.js:35"
             },
             "result": {
-              "status": "passed",
-              "duration": 8076344899
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 7,
-            "name": "Verify Alerts Page Functionality",
+            "name": "Verify Product Adoption Page Functionality",
             "match": {
-              "location": "tests\\headsup.spec.js:35"
+              "location": "tests\\invoice.spec.js:42"
             },
             "result": {
-              "status": "passed",
-              "duration": 9328425399
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 8,
-            "name": "Verify Feedback Page Functionality",
+            "name": "Verify Contract Overview Page Functionality",
             "match": {
-              "location": "tests\\headsup.spec.js:42"
-            },
-            "result": {
-              "status": "failed",
-              "duration": 38025468900,
-              "error_message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//*[@id=\"Heads up_Feedback\"]')\u001b[22m\n\n    at HeadsupPage.clickFeedbackModule (C:\\projects\\PlayWrightAutomation\\pages\\headsupPage.js:62:54)\n    at CustomWorld.<anonymous> (C:\\projects\\PlayWrightAutomation\\tests\\headsup.spec.js:44:26)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 9,
-            "name": "Verify Maintenance Windows Page Functionality",
-            "match": {
-              "location": "tests\\headsup.spec.js:51"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 10,
-            "name": "Verify Rule Category Controls Page Functionality",
-            "match": {
-              "location": "tests\\headsup.spec.js:68"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 11,
-            "name": "Verify Rules Page Functionality",
-            "match": {
-              "location": "tests\\headsup.spec.js:74"
+              "location": "tests\\invoice.spec.js:49"
             },
             "result": {
               "status": "skipped",
@@ -127,11 +88,11 @@
         "type": "scenario"
       }
     ],
-    "id": "verify-heads-up-module",
+    "id": "verify-invoice-management-module",
     "line": 1,
     "keyword": "Feature",
-    "name": "Verify Heads up Module",
+    "name": "Verify Invoice Management Module",
     "tags": [],
-    "uri": "features\\headsup.feature"
+    "uri": "features\\invoice.feature"
   }
 ]

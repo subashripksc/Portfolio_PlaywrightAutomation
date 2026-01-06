@@ -14,7 +14,7 @@ Given('the user navigates to the login page', async function () {
     let retries = 3;
     while (retries > 0) {
         try {
-            const response = await this.page.goto(loginData.oktaurl, { waitUntil: 'load', timeout: 60000 });
+            const response = await this.page.goto(loginData.oktaurl, { waitUntil: 'load', timeout: 80000 });
             if (response) {
                 console.log('Response status:', response.status());
             } else {

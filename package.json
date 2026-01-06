@@ -17,17 +17,17 @@
     "author": "",
     "license": "ISC",
     "devDependencies": {
-        "@cucumber/cucumber": "^11.2.0",
-        "@playwright/test": "^1.50.1",
+        "@cucumber/cucumber": "^11.3.0",
+        "@playwright/test": "^1.57.0",
         "@types/node": "^22.13.4",
         "chai": "^5.2.0",
         "cross-env": "^7.0.3",
-        "cucumber-html-reporter": "^7.2.0"
+        "cucumber-html-reporter": "^6.0.0"
     },
     "dependencies": {
         "concurrently": "^9.1.2",
         "dotenv": "^16.4.7",
-        "nodemailer": "^6.10.1",
+        "nodemailer": "^7.0.12",
         "playwright": "^1.52.0"
     },
     "directories": {

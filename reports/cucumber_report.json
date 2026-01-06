@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2264263199
+              "duration": 4439970400
             }
           },
           {
@@ -23,12 +23,12 @@
             "line": 4,
             "name": "I am logged in to the application",
             "match": {
-              "location": "tests\\invoice.spec.js:16"
+              "location": "tests\\microsoftHost.spec.js:14"
             },
             "result": {
               "status": "failed",
-              "duration": 22087152699,
-              "error_message": "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://admin.devmgmt.blk/\nCall log:\n\u001b[2m  - navigating to \"https://admin.devmgmt.blk/\", waiting until \"load\"\u001b[22m\n\n    at CustomWorld.<anonymous> (C:\\projects\\PlayWrightAutomation\\tests\\invoice.spec.js:17:21)"
+              "duration": 43391404399,
+              "error_message": "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://admin.devmgmt.blk/\nCall log:\n\u001b[2m  - navigating to \"https://admin.devmgmt.blk/\", waiting until \"load\"\u001b[22m\n\n    at CustomWorld.<anonymous> (C:\\Users\\spiraisudi\\Downloads\\Documents\\Documents\\GitHub\\Portfolio-Playwright-Automation\\tests\\microsoftHost.spec.js:15:21)"
             }
           },
           {
@@ -36,11 +36,8 @@
             "keyword": "When ",
             "line": 5,
             "name": "Navigate to Invoices Page and verify its functionality",
-            "match": {
-              "location": "tests\\invoice.spec.js:22"
-            },
             "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           },
@@ -49,11 +46,8 @@
             "keyword": "Then ",
             "line": 6,
             "name": "Verify Cost Analysis Page Functionality",
-            "match": {
-              "location": "tests\\invoice.spec.js:35"
-            },
             "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           },
@@ -62,11 +56,8 @@
             "keyword": "Then ",
             "line": 7,
             "name": "Verify Product Adoption Page Functionality",
-            "match": {
-              "location": "tests\\invoice.spec.js:42"
-            },
             "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           },
@@ -75,11 +66,8 @@
             "keyword": "Then ",
             "line": 8,
             "name": "Verify Contract Overview Page Functionality",
-            "match": {
-              "location": "tests\\invoice.spec.js:49"
-            },
             "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           }
